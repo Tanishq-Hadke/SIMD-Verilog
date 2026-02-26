@@ -1,0 +1,10 @@
+0.7
+2020.2
+Oct 13 2023
+20:47:58
+C:/Users/acer/SIMD/SIMD.sim/sim_1/behav/xsim/glbl.v,1697210495,verilog,,,,glbl,,,,,,,,
+C:/Users/acer/SIMD/SIMD.srcs/sim_1/new/processor_tb.v,1772086325,verilog,,,,processor_tb,,,,,,,,
+C:/Users/acer/SIMD/SIMD.srcs/sources_1/new/CPUtop.v,1772086198,verilog,,C:/Users/acer/SIMD/SIMD.srcs/sources_1/new/SIMDadd.v,,CPUtop,,,,,,,,
+C:/Users/acer/SIMD/SIMD.srcs/sources_1/new/SIMDadd.v,1772086206,verilog,,C:/Users/acer/SIMD/SIMD.srcs/sources_1/new/SIMDmultiply.v,,SIMDadd,,,,,,,,
+C:/Users/acer/SIMD/SIMD.srcs/sources_1/new/SIMDmultiply.v,1772086224,verilog,,C:/Users/acer/SIMD/SIMD.srcs/sources_1/new/SIMDshifter.v,,SIMDmultiply,,,,,,,,
+C:/Users/acer/SIMD/SIMD.srcs/sources_1/new/SIMDshifter.v,1772086274,verilog,,C:/Users/acer/SIMD/SIMD.srcs/sim_1/new/processor_tb.v,,SIMDshifter,,,,,,,,

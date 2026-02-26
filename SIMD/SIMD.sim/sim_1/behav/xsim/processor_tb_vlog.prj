@@ -1,0 +1,13 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../SIMD.srcs/sources_1/new/CPUtop.v" \
+"../../../../SIMD.srcs/sources_1/new/SIMDadd.v" \
+"../../../../SIMD.srcs/sources_1/new/SIMDmultiply.v" \
+"../../../../SIMD.srcs/sources_1/new/SIMDshifter.v" \
+"../../../../SIMD.srcs/sim_1/new/processor_tb.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
